@@ -4,6 +4,7 @@
 ![Coq 8.19.2](https://github.com/takanuva/tarski-rocq/actions/workflows/coq-8.19.2.yml/badge.svg)
 ![Coq 8.20.1](https://github.com/takanuva/tarski-rocq/actions/workflows/coq-8.20.1.yml/badge.svg)
 ![Coq 9.0](https://github.com/takanuva/tarski-rocq/actions/workflows/coq-9.0.yml/badge.svg)
+![Coq 9.3](https://github.com/takanuva/tarski-rocq/actions/workflows/coq-9.3.yml/badge.svg)
 
 There is a problem: Rocq doesn't support [induction-recursion][wikipedia] as
 Agda does. This has often been a problem for formalizing dependent type theories
