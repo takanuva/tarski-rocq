@@ -2,3 +2,4 @@
 
 theories/InductionRecursion.v
 theories/Tarski.v
+theories/Predicativity.v
